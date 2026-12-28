@@ -1085,6 +1085,15 @@
       "inStock": true,
       "stockQty": "",
       "qty": 1
+    },
+    {
+      "id": "1798454185549",
+      "name": "פירורי לחם של פירורית",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
     }
   ],
   "tempShopping": []
