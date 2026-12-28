@@ -11,7 +11,8 @@
     "מזון מהמקרר ומהמקפיא",
     "ניקיון הבית וחד פעמי",
     "פירות וירקות",
-    "סלטים וממרחים"
+    "סלטים וממרחים",
+    "תבלינים"
   ],
   "items": [
     {
@@ -936,6 +937,150 @@
       "id": "1798454045799",
       "name": "בזיליקום",
       "category": "מזון מהמקרר ומהמקפיא",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454099178",
+      "name": "חוויאג' למרק",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454102933",
+      "name": "כמון",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454105715",
+      "name": "קינמון",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454107127",
+      "name": "בהרט",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454108652",
+      "name": "תבלין שווארמה",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454116472",
+      "name": "פלפל אנגלי",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454122964",
+      "name": "פפריקה מתוקה",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454125928",
+      "name": "כורכום",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454127523",
+      "name": "צ'ילי גרוס",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454133826",
+      "name": "כוסברה טחון",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454139250",
+      "name": "מלח לימון",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454143062",
+      "name": "ראס אל חנות",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454144586",
+      "name": "קארי",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454162757",
+      "name": "פפריקה חריפה",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454165110",
+      "name": "שמיר",
+      "category": "תבלינים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454166475",
+      "name": "טימין",
+      "category": "תבלינים",
       "store": "סופר",
       "inStock": true,
       "stockQty": "",
