@@ -913,6 +913,33 @@
       "inStock": true,
       "stockQty": "",
       "qty": 1
+    },
+    {
+      "id": "1798454039994",
+      "name": "פטרוזיליה",
+      "category": "מזון מהמקרר ומהמקפיא",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454042871",
+      "name": "כוסברה",
+      "category": "מזון מהמקרר ומהמקפיא",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798454045799",
+      "name": "בזיליקום",
+      "category": "מזון מהמקרר ומהמקפיא",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
     }
   ],
   "tempShopping": []
