@@ -191,9 +191,9 @@
       "name": "שמן קנולה מזוכך",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 4
     },
     {
       "id": "1798387307191",
@@ -1091,7 +1091,7 @@
       "name": "פירורי לחם של פירורית",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     }
