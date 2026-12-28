@@ -10,7 +10,8 @@
     "מוצרי מקרר וביצים",
     "מזון מהמקרר ומהמקפיא",
     "ניקיון הבית וחד פעמי",
-    "פירות וירקות"
+    "פירות וירקות",
+    "סלטים וממרחים"
   ],
   "items": [
     {
@@ -575,6 +576,339 @@
       "id": "1798387455805",
       "name": "תפוח אדמה לבן ארוז",
       "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445687193",
+      "name": "קצפת מתוקה",
+      "category": "מוצרי חלב",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445690188",
+      "name": "גבינה צהובה",
+      "category": "מוצרי חלב",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445693663",
+      "name": "ביצים",
+      "category": "מוצרי מקרר וביצים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445697175",
+      "name": "חומוס",
+      "category": "מוצרי מקרר וביצים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445701368",
+      "name": "ממרח שוקולד לבן",
+      "category": "סלטים וממרחים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445704971",
+      "name": "רוטב ברביקיו",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445708156",
+      "name": "רוטב צ'ילי מתוק",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445711305",
+      "name": "רוטב סויה",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445714192",
+      "name": "מיונז",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445717190",
+      "name": "פסטו",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445720092",
+      "name": "חרדל",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445725584",
+      "name": "שום כתוש",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445729410",
+      "name": "רוטב חריף",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445733494",
+      "name": "מיץ לימון",
+      "category": "יינות, משקאות כהליים, תירוש ומשקאות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445736257",
+      "name": "יין",
+      "category": "יינות, משקאות כהליים, תירוש ומשקאות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445739964",
+      "name": "פלפל",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445743050",
+      "name": "כרוב",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445750926",
+      "name": "לימון",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445755883",
+      "name": "גזר",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445759137",
+      "name": "פטריות שמפיניון",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445762151",
+      "name": "חציל",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445765272",
+      "name": "עשבי תיבול",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445768426",
+      "name": "עגבנייה",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445772346",
+      "name": "מלפפון",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445777944",
+      "name": "בצל",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445781241",
+      "name": "בננה",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445787340",
+      "name": "תפוח",
+      "category": "פירות וירקות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445791055",
+      "name": "שעועית קפואה",
+      "category": "מזון מהמקרר ומהמקפיא",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445795450",
+      "name": "לחמניות",
+      "category": "לחמים ומוצרי מאפה",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445799251",
+      "name": "קמח פיצה",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445802272",
+      "name": "קורנפלור",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445805584",
+      "name": "חצאי משמש בסירופ",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445808671",
+      "name": "שמן זית",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445812037",
+      "name": "תירס משומר",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445816354",
+      "name": "קפה נמס",
+      "category": "יינות, משקאות כהליים, תירוש ומשקאות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445819933",
+      "name": "ברנדי",
+      "category": "יינות, משקאות כהליים, תירוש ומשקאות",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
+    },
+    {
+      "id": "1798445823061",
+      "name": "ליקר",
+      "category": "יינות, משקאות כהליים, תירוש ומשקאות",
       "store": "סופר",
       "inStock": true,
       "stockQty": "",
