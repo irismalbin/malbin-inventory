@@ -29,7 +29,7 @@
       "name": "חלב מועשר 3% בבקבוק",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -38,7 +38,7 @@
       "name": "קוטג' 5% שומן",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -47,7 +47,7 @@
       "name": "חמאה מהדרין",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -65,7 +65,7 @@
       "name": "בסיס להכנת קצפת",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -74,7 +74,7 @@
       "name": "גבינה לבנה 5% שומן",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -101,7 +101,7 @@
       "name": "מעדן הגולן שוקולד",
       "category": "מוצרי חלב",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -137,7 +137,7 @@
       "name": "ממרח השחר העולה",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -146,7 +146,7 @@
       "name": "סוכר לבן",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -155,7 +155,7 @@
       "name": "אורז פרסי קלאסי",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -182,7 +182,7 @@
       "name": "קמח תופח",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -200,7 +200,7 @@
       "name": "אינסטנט פודינג וניל",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -215,10 +215,10 @@
     },
     {
       "id": "1798387315528",
-      "name": "מחית עגבניות קלה",
+      "name": "מחית עגבניות קלה mutti",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -227,7 +227,7 @@
       "name": "מרק בטעם עוף זך",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -254,7 +254,7 @@
       "name": "פסטה מסולסלים",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -281,7 +281,7 @@
       "name": "פסטה קרניים בינוניות",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -290,7 +290,7 @@
       "name": "קטשופ",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -299,7 +299,7 @@
       "name": "קמח לבן",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -344,7 +344,7 @@
       "name": "שמרים יבשים שמרית",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -416,7 +416,7 @@
       "name": "קוקה קולה פחיות",
       "category": "יינות, משקאות כהליים, תירוש ומשקאות",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -434,7 +434,7 @@
       "name": "ורדי אפרסק",
       "category": "יינות, משקאות כהליים, תירוש ומשקאות",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -443,7 +443,7 @@
       "name": "לחם אחיד פרוס",
       "category": "לחמים ומוצרי מאפה",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -488,7 +488,7 @@
       "name": "שום כתוש קפוא במגשית",
       "category": "מזון מהמקרר ומהמקפיא",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -524,7 +524,7 @@
       "name": "מגבות נייר",
       "category": "ניקיון הבית וחד פעמי",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -605,7 +605,7 @@
       "name": "ביצים",
       "category": "מוצרי מקרר וביצים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -632,7 +632,7 @@
       "name": "רוטב ברביקיו",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -686,7 +686,7 @@
       "name": "שום כתוש",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -884,7 +884,7 @@
       "name": "תירס משומר",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -956,7 +956,7 @@
       "name": "כמון",
       "category": "תבלינים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -1001,7 +1001,7 @@
       "name": "פפריקה מתוקה",
       "category": "תבלינים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -1091,7 +1091,7 @@
       "name": "פירורי לחם של פירורית",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": false,
+      "inStock": true,
       "stockQty": "",
       "qty": 1
     },
@@ -1100,16 +1100,16 @@
       "name": "מיני קרוטונים אוסם",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
     {
-      "id": "1798561775989",
-      "name": "עגבניות מרוסקות בשימורים מוטי",
+      "id": "1798562155308",
+      "name": "עגבניות מרוסקות יכין 240 גרפ",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     }
