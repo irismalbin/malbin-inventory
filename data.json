@@ -49,7 +49,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 3
     },
     {
       "id": "1798387249752",
@@ -67,7 +67,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 2
     },
     {
       "id": "1798387255642",
@@ -148,7 +148,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 4
     },
     {
       "id": "1798387291033",
@@ -157,7 +157,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 3
     },
     {
       "id": "1798387293846",
@@ -184,7 +184,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 2
     },
     {
       "id": "1798387304480",
@@ -202,7 +202,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 3
     },
     {
       "id": "1798387309644",
@@ -263,7 +263,7 @@
       "name": "פסטה ספגטי מס' 8",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -301,7 +301,7 @@
       "store": "סופר",
       "inStock": false,
       "stockQty": "",
-      "qty": 1
+      "qty": 2
     },
     {
       "id": "1798387350061",
@@ -317,7 +317,7 @@
       "name": "רוטב צלי לבשר בשקית",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
-      "inStock": true,
+      "inStock": false,
       "stockQty": "",
       "qty": 1
     },
@@ -1107,6 +1107,15 @@
     {
       "id": "1798562155308",
       "name": "עגבניות מרוסקות יכין 240 גרפ",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": false,
+      "stockQty": "",
+      "qty": 2
+    },
+    {
+      "id": "1798562714926",
+      "name": "שקדי מרק",
       "category": "בישול, אפייה ושימורים",
       "store": "סופר",
       "inStock": false,
