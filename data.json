@@ -1121,6 +1121,15 @@
       "inStock": false,
       "stockQty": "",
       "qty": 1
+    },
+    {
+      "id": "1798629114923",
+      "name": "ממרח השחר פרווה",
+      "category": "בישול, אפייה ושימורים",
+      "store": "סופר",
+      "inStock": true,
+      "stockQty": "",
+      "qty": 1
     }
   ],
   "tempShopping": []
